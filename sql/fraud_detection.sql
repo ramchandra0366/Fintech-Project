@@ -69,7 +69,7 @@ SELECT TOP 50
             THEN 'HIGH_RISK_SEGMENT'
 
         ELSE 'NO_FLAG'
-    END AS fraud_indicator
+    END AS fraud_indicatoR
 
 FROM dbo.transactions AS t
 INNER JOIN dbo.accounts AS a
